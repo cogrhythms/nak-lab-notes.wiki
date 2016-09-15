@@ -3,7 +3,15 @@
 
 1. Join the NaK mailing list (https://groups.google.com/forum/#!forum/nak-short-list).
 
-1. Share your Google Calendar availability with the CRC Group (to aid with scheduling; tutorial [here](https://docs.google.com/document/d/1RxCpeTjPtOsbkgREhLC_H5I9QJdeGO47l6kCQxHR6bY/edit)).
+1. Set up your calendar
+
+      1. Share your Google Calendar availability with the CRC Group (to aid with scheduling; tutorial [here](https://docs.google.com/document/d/1RxCpeTjPtOsbkgREhLC_H5I9QJdeGO47l6kCQxHR6bY/edit)).
+
+      1. Follow the main NaK Google Calendar (3 different ways):
+           * Add to your Google Calendar: lg0i84cqme20ha7j6tc3q96ihs@group.calendar.google.com. (Type this in under “add a friend’s calendar” on calendar.google.com)
+           * Add to Apple Calendar, iCal: https://calendar.google.com/calendar/ical/lg0i84cqme20ha7j6tc3q96ihs%40group.calendar.google.com/public/basic.ics
+           * View calendar on web: https://calendar.google.com/calendar/embed?src=lg0i84cqme20ha7j6tc3q96ihs%40group.calendar.google.com&ctz=America/New_York
+web address
 
 1. Create a [GitHub](https://github.com/join?source=header-home) account and join the [CogRhythms](https://github.com/cogrhythms) group.
 
