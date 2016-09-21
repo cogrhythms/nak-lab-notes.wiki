@@ -3,6 +3,7 @@
 # NaK-Specific
 ### NaK Communications
 1. NaK Short List (email group for core team): https://groups.google.com/forum/#!forum/nak-short-list
+1. Cognitive Rhythms Collaborative (email group for current CRC members and alumni): https://groups.google.com/forum/#!forum/crcers
 1. NaK Calendar (3 ways to follow):
      * Add to your Google Calendar: lg0i84cqme20ha7j6tc3q96ihs@group.calendar.google.com. (Type this in under “add a friend’s calendar” on calendar.google.com)
      * Add to Apple Calendar, iCal: https://calendar.google.com/calendar/ical/lg0i84cqme20ha7j6tc3q96ihs%40group.calendar.google.com/public/basic.ics
