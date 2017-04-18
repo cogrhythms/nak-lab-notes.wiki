@@ -1,4 +1,3 @@
-# Connectivity of LTS and FS cells
 
 
 Here are a few papers on connectivity involving LTS cells. These notes are based on a conversation between Michelle, Dave, and Nancy (April 18, 2017)
