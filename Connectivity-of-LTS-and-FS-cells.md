@@ -1,6 +1,6 @@
 
 
-Here are a few papers on connectivity involving LTS cells. These notes are based on a conversation between Michelle, Dave, and Nancy (April 18, 2017)
+Here are a few papers on connectivity between FS and LTS cells. These notes are based on a conversation between Michelle, Dave, and Nancy (April 18, 2017)
 
 **Overall summary**: Fast spiking cells do inhibit LTS cells, but parvalbumin (Pvalb) cells don’t inhibit somatostatin (SOM) cells. Thus, Pvalb and SOM cells might be subsets of basket and LTS cells, respectively, with specific connectivity patterns.
 
