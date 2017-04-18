@@ -15,7 +15,7 @@ Here’s a summary of the acronyms used in the paper. Layer 2/3: L23 Martinotti 
 
 3. Human Brain Project neocortical microcircuit connectivity (https://bbp.epfl.ch/nmc-portal/welcome): Click “Microcircuit” and then select the layers and cell types you want to compare. Glossary of cell types is here: https://bbp.epfl.ch/nmc-portal/glossary. I checked, and they do not have goblet cells; however, it’s possible they could be going by a different name.
 
-4. Pfeffer et al: "Pvalb-expressing cells preferentially inhibited one another, Sst-expressing cells avoided one another and inhibited all other types of interneurons, and Vip-expressing cells preferen- tially inhibited Sst-expressing cells.”  See Fig. 4, showing that parvalbumin cells do not inhibit SOM cells.
+4. Pfeffer et al: This paper shows the converse - that parvalbumin cells do not inhibit SOM cells. "Pvalb-expressing cells preferentially inhibited one another, Sst-expressing cells avoided one another and inhibited all other types of interneurons, and Vip-expressing cells preferentially inhibited Sst-expressing cells.”  See Fig. 4.
 
 # References:
 
