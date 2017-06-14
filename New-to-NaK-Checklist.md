@@ -1,7 +1,8 @@
-
 ### Some things to do when you first join NaK
 
 1. Join the NaK mailing list (https://groups.google.com/forum/#!forum/nak-short-list).
+
+1. Join the CRC journal club (https://groups.google.com/forum/#!forum/crc-physiology-and-rhythms)
 
 1. Set up your calendar
 
