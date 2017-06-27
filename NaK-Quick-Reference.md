@@ -6,3 +6,4 @@
      * Add to Apple Calendar, iCal: https://calendar.google.com/calendar/ical/lg0i84cqme20ha7j6tc3q96ihs%40group.calendar.google.com/public/basic.ics
      * View calendar on web: https://calendar.google.com/calendar/embed?src=lg0i84cqme20ha7j6tc3q96ihs%40group.calendar.google.com&ctz=America/New_York
 1. Tutorial for sharing your calendar availability: https://docs.google.com/document/d/1RxCpeTjPtOsbkgREhLC_H5I9QJdeGO47l6kCQxHR6bY
+1. Mendeley Group: (https://www.mendeley.com/groups/10889811/crc/)
