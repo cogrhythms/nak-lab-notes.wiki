@@ -4,6 +4,8 @@
 
 1. Join the CRC journal club (https://groups.google.com/forum/#!forum/crc-physiology-and-rhythms)
 
+1. Create a Mendeley account and request to join the [CRC group](https://www.mendeley.com/groups/10889811/crc/members/) to access the CRC annotated bibliography
+
 1. Set up your calendar
 
       1. Share your Google Calendar availability with the CRC Group (to aid with scheduling; tutorial [here](https://docs.google.com/document/d/1RxCpeTjPtOsbkgREhLC_H5I9QJdeGO47l6kCQxHR6bY/edit)).
