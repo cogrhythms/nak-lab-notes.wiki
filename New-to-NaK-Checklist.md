@@ -2,7 +2,7 @@
 
 1. Join the NaK mailing list (https://groups.google.com/forum/#!forum/nak-short-list).
 
-1. Join the CRC mailing list(https://groups.google.com/forum/#!forum/crcers)
+1. Join the CRC mailing list (https://groups.google.com/forum/#!forum/crcers)
 
 1. Join the CRC journal club (https://groups.google.com/forum/#!forum/crc-physiology-and-rhythms)
 
