@@ -2,6 +2,8 @@
 
 1. Join the NaK mailing list (https://groups.google.com/forum/#!forum/nak-short-list).
 
+1. Join the CRC mailing list(https://groups.google.com/forum/#!forum/crcers)
+
 1. Join the CRC journal club (https://groups.google.com/forum/#!forum/crc-physiology-and-rhythms)
 
 1. Create a Mendeley account and request to join the [CRC group](https://www.mendeley.com/groups/10889811/crc/) to access the CRC annotated bibliography
