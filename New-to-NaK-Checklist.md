@@ -14,7 +14,7 @@
 
       1. Follow the main NaK Google Calendar (3 different ways):
            * Add to your Google Calendar: lg0i84cqme20ha7j6tc3q96ihs@group.calendar.google.com. (Type this in under “add a friend’s calendar” on calendar.google.com)
-           * Add to Apple Calendar, iCal: https://calendar.google.com/calendar/ical/lg0i84cqme20ha7j6tc3q96ihs%40group.calendar.google.com/public/basic.ics
+           * [Subscribe](https://support.apple.com/guide/calendar/subscribe-to-calendars-icl1022/mac) on Apple Calendar, iCal: https://calendar.google.com/calendar/ical/lg0i84cqme20ha7j6tc3q96ihs%40group.calendar.google.com/public/basic.ics
            * View calendar on web: https://calendar.google.com/calendar/embed?src=lg0i84cqme20ha7j6tc3q96ihs%40group.calendar.google.com&ctz=America/New_York
 web address
 
