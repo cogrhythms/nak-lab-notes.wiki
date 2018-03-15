@@ -16,7 +16,6 @@
            * Add to your Google Calendar: lg0i84cqme20ha7j6tc3q96ihs@group.calendar.google.com. (Type this in under “add a friend’s calendar” on calendar.google.com)
            * [Subscribe](https://support.apple.com/guide/calendar/subscribe-to-calendars-icl1022/mac) on Apple Calendar, iCal: https://calendar.google.com/calendar/ical/lg0i84cqme20ha7j6tc3q96ihs%40group.calendar.google.com/public/basic.ics
            * View calendar on web: https://calendar.google.com/calendar/embed?src=lg0i84cqme20ha7j6tc3q96ihs%40group.calendar.google.com&ctz=America/New_York
-web address
 
 1. Create a [GitHub](https://github.com/join?source=header-home) account and join the [CogRhythms](https://github.com/cogrhythms) group.
 
