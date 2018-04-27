@@ -6,7 +6,7 @@
 
 1. Join the CRC journal club (https://groups.google.com/forum/#!forum/crc-physiology-and-rhythms)
 
-1. Request access to the NaK Google drive containing the weekly meetings and presenter schedule.
+1. Request access to the NaK Google drive containing the [weekly meetings and presenter schedule](https://docs.google.com/spreadsheets/d/1Z0YtdG2TwB3cD2YI1gIAhVjN4PntjO8x6zsv4yuv-qw/edit?usp=sharing).
 
 1. ~~Create a Mendeley account and request to join the [CRC group](https://www.mendeley.com/groups/10889811/crc/) to access the CRC annotated bibliography~~
 
