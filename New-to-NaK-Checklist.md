@@ -6,7 +6,9 @@
 
 1. Join the CRC journal club (https://groups.google.com/forum/#!forum/crc-physiology-and-rhythms)
 
-1. Create a Mendeley account and request to join the [CRC group](https://www.mendeley.com/groups/10889811/crc/) to access the CRC annotated bibliography
+1. Request access to the NaK Google drive containing the weekly meetings and presenter schedule.
+
+1. ~~Create a Mendeley account and request to join the [CRC group](https://www.mendeley.com/groups/10889811/crc/) to access the CRC annotated bibliography~~
 
 1. Set up your calendar
 
@@ -26,6 +28,7 @@
 1. Join other neuroscience-related mailing lists of interest (see [CRC Quick Reference](https://github.com/cogrhythms/nak-lab-notes/wiki/CRC-Quick-Reference)).
 
 1. Set up an account on the BU Shared Computer Cluster (BU SCC) (see [here](http://www.bu.edu/tech/support/research/account-management/)):
-> If you are interested in using the SCC, you either need to be added to an existing project or apply (or have a faculty member you are working with apply) to create a new project. Undergraduate and graduate students interested in using the facilities, but not yet associated with a Research Computing Project, may contact help@scc.bu.edu to inquire about a start-up account with access to the batch nodes, a small CPU allocation, and limited time duration. Once you have an account, you can view your usage, change your default project, and update contact information.
+
+    1. If you are interested in using the SCC, you either need to be added to an existing project or apply (or have a faculty member you are working with apply) to create a new project. Undergraduate and graduate students interested in using the facilities, but not yet associated with a Research Computing Project, may contact help@scc.bu.edu to inquire about a start-up account with access to the batch nodes, a small CPU allocation, and limited time duration. Once you have an account, you can view your usage, change your default project, and update contact information.
 
 1. Email the web admin about adding your profile to the [Cognitive Rhythms Collaborative](https://cogrhythms.bu.edu/) website.
