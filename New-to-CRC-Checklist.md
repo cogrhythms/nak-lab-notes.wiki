@@ -1,5 +1,7 @@
 ### Some things to do when you first join the CRC
 
+1. Introduce yourself to [Nancy Kopell](mailto:nk@bu.edu), the Cognitive Rhythms Collaborative director
+
 1. Join the CRC mailing list (https://groups.google.com/forum/#!forum/crcers)
 
 1. Join the CRC journal club (https://groups.google.com/forum/#!forum/crc-physiology-and-rhythms)
