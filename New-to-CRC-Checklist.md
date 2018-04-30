@@ -14,4 +14,4 @@
 
 1. Join other neuroscience-related mailing lists of interest (see [CRC Quick Reference](https://github.com/cogrhythms/nak-lab-notes/wiki/CRC-Quick-Reference)).
 
-1. Email the web admin about adding your profile to the [Cognitive Rhythms Collaborative](https://cogrhythms.bu.edu/) website.
+1. Email the [web admin](cogweb@math.bu.edu) about adding your profile to the [Cognitive Rhythms Collaborative](https://cogrhythms.bu.edu/) website.
