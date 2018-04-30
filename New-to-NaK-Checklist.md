@@ -31,4 +31,4 @@
 
     1. If you are interested in using the SCC, you either need to be added to an existing project or apply (or have a faculty member you are working with apply) to create a new project. Undergraduate and graduate students interested in using the facilities, but not yet associated with a Research Computing Project, may contact help@scc.bu.edu to inquire about a start-up account with access to the batch nodes, a small CPU allocation, and limited time duration. Once you have an account, you can view your usage, change your default project, and update contact information.
 
-1. Email the [web admin](cogweb@math.bu.edu) about adding your profile to the [Cognitive Rhythms Collaborative](https://cogrhythms.bu.edu/) website.
+1. Email the [web admin](cogweb@math.bu.edu) about adding your profile to the [Cognitive Rhythms Collaborative](http://cogrhythms.bu.edu/) website.
