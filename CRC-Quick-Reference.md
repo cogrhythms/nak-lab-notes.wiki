@@ -9,10 +9,8 @@
 1. comp-neuro email list: http://www.tnb.ua.ac.be/mailman/listinfo/comp-neuro
 1. boston neurotalks: https://beta.groups.yahoo.com/neo/groups/boston-neurotalks/info 
 
-### Software
+### Resources
 1. [Open Computational Neuroscience Resources](https://github.com/asoplata/open-computational-neuroscience-resources)
-1. Chronux : http://chronux.org/
-1. FieldTrip : http://www.fieldtriptoolbox.org/
 1. [Open Science Resources](https://github.com/asoplata/open-science-resources)
 
 
