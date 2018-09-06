@@ -1,5 +1,5 @@
 ### NaK Communications
-1. NaK Short List (email group for core team): https://groups.google.com/forum/#!forum/nak-short-list
+1. NaK Short List (email group for core team): https://groups.google.com/forum/#!forum/nak-announcements
 1. Cognitive Rhythms Collaborative (email group for current CRC members and alumni): https://groups.google.com/forum/#!forum/crcers
 
 ### NaK Schedule
