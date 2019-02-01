@@ -7,7 +7,8 @@
 
 ### Email Lists
 1. comp-neuro email list: http://www.tnb.ua.ac.be/mailman/listinfo/comp-neuro
-1. boston neurotalks: https://beta.groups.yahoo.com/neo/groups/boston-neurotalks/info 
+1. boston neurotalks: https://beta.groups.yahoo.com/neo/groups/boston-neurotalks/info
+1. mit bcs: http://mailman.mit.edu/mailman/listinfo/bcs-talks
 
 ### Resources
 1. [Open Computational Neuroscience Resources](https://github.com/asoplata/open-computational-neuroscience-resources)
